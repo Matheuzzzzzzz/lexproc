@@ -1,0 +1,35 @@
+LexProccesus – Sistema de Gestão Júridica
+web – html
+ 
+1. Cadastro de Clientes 
+Funcionalidade para registrar e gerenciar informações dos clientes.
+
+2. Cadastro de Advogados 
+Funcionalidade para registrar e gerenciar informações de advogados.
+
+3. Cadastro e Gestão de Processos 
+Gerenciamento dos processos jurídicos de cada cliente. 
+
+4. Agenda de Compromissos 
+Controle de compromissos jurídicos e administrativos. 
+Reuniões 
+Compromissos
+Audiências 
+
+5. Gestão Financeira 
+Controle financeiro vinculado aos contratos e clientes. 
+
+6. Controle de Documentos 
+Organização e armazenamento de documentos por processo. 
+
+7. Relatórios de Consultas 
+Ferramenta de análise e extração de informações do sistema. 
+
+8. Sistema de comunicação entre os usuários 
+Plataforma interna de relações profissionais entre os usuários.
+
+9. Contato cliente e advogado
+Plataforma de comunicação entre os advogados e clientes.
+
+10. Plataforma de peticionamento
+Editor de texto integrado com modelos prontos e assinatura digital integrada.
